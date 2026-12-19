@@ -1,0 +1,19 @@
+{
+  "name": "liliyuh",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "astro",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "astro": "^5.18.2"
+  },
+  "private": true
+}

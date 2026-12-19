@@ -1,0 +1,22 @@
+<section id="me"><div class="wrap duo">
+<div class="copy">
+<span class="micro">Hi, I’m</span>
+<h1>LILIYUH</h1>
+<p>I’m Liliya. I write code, get way too invested in city builders and occasionally make my headphones regret their life choices.</p>
+<a class="pill" href="#projects">Follow the rabbit hole <span>↓</span></a>
+</div>
+<button class="portrait" aria-label="Another fact about Liliya">
+<img src="/portrait.webp" alt="Liliyuh winking in pink headphones and a cat-ear cap" width="1254" height="1254" fetchpriority="high"/>
+<span class="bubble" aria-live="polite">psst, tap me ♡</span>
+<span class="star" aria-hidden="true">✦</span>
+</button>
+</div></section>
+<script>
+const photo=document.querySelector<HTMLButtonElement>('.portrait')!
+const facts=['Foxes. Always foxes.','Horror movies? Yes. Games? Nope.','My favourite colour is actually blue.','One more Minecraft build…','psst, tap me ♡']
+let i=0
+photo.onclick=()=>{
+ photo.querySelector('.bubble')!.textContent=facts[i++%facts.length]
+ if(!document.documentElement.classList.contains('still')) photo.animate([{scale:'.96'},{scale:'1.03'},{scale:'1'}],{duration:350})
+}
+</script>
