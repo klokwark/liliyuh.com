@@ -1,0 +1,19 @@
+<section id="content"><div class="wrap duo"><div class="copy">
+<span class="micro">Content / on the drawing board</span>
+<h2>My save file has a <em>traffic problem.</em></h2>
+<p>I’ll spend an evening fixing one intersection, then spend another evening filming a sewing machine. Both belong on my channel.</p>
+<p>Until the first video, you can have the lights.</p>
+</div>
+<button class="city" aria-label="Switch city lights" aria-pressed="true">
+<span class="moon"></span>
+<span class="skyline">{[40,66,50,78,58,31,46,68,35,55,43].map((h,i)=><span style={'height:'+h+'%;--d:-'+i*0.43+'s'}></span>)}</span>
+<span class="switch">Lights on</span></button>
+</div></section>
+<script>
+const city=document.querySelector<HTMLButtonElement>('.city')!
+city.onclick=()=>{
+ const on=city.getAttribute('aria-pressed')!=='true'
+ city.setAttribute('aria-pressed',String(on))
+ city.querySelector('.switch')!.textContent=on?'Lights on':'Lights off'
+}
+</script>

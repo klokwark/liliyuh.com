@@ -1,0 +1,30 @@
+---
+import '@fontsource-variable/outfit/index.css'
+import '@fontsource/michroma/latin-400.css'
+import '../styles/main.css'
+import Navigation from '../components/Navigation.astro'
+import Character from '../components/Character.astro'
+import Workshop from '../components/Workshop.astro'
+import Channel from '../components/Channel.astro'
+import Sound from '../components/Sound.astro'
+import Signoff from '../components/Signoff.astro'
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>LILIYUH ✦ Inside my world</title>
+<meta name="description" content="Come meet Liliyuh, follow a stage outfit from sketch to LED prototype, and explore gaming and bass music."/>
+<meta name="theme-color" content="#10090e"/><link rel="icon" href="/star.svg"/>
+</head><body>
+<Navigation/>
+<main><Character/><Workshop/><Channel/><Sound/></main>
+<Signoff/>
+<script>
+const observer = new IntersectionObserver(entries=>{
+ for (const e of entries) if(e.isIntersecting){
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))
+ }
+},{rootMargin:'-30% 0px -45%'})
+document.querySelectorAll('main section').forEach(section=>observer.observe(section))
+</script>
+</body></html>

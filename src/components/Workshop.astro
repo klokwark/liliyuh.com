@@ -1,0 +1,18 @@
+<section id="projects"><div class="wrap duo reverse">
+<div class="copy"><span class="micro">Projects / in planning</span>
+<h2>Can I make a dress <em>dance?</em></h2>
+<p>I saw Evil Neuro’s concert outfit and immediately started thinking about the wiring. Then I remembered the last thing I sewed was a pillow.</p>
+<p>The plan is a one-piece dress, detachable sleeves and a broken heart that lights up on beat. Try a lighting cue.</p>
+<div class="modes" role="group" aria-label="Outfit lighting preview">{['Studio','Pink','Pulse'].map((m,i)=><button aria-pressed={i===0?'true':'false'}>{m}</button>)}</div>
+</div>
+<figure class="outfit" data-cue="studio">
+<img src="/costume.webp" loading="lazy" alt="Front and back of the red and black LED dress concept" width="1536" height="1024"/>
+<div class="glow"></div><figcaption>Concept art · lighting simulation</figcaption></figure>
+</div></section>
+<script>
+const cues=document.querySelectorAll<HTMLButtonElement>('.modes button')
+cues.forEach(button=>button.onclick=()=>{
+ cues.forEach(b=>b.setAttribute('aria-pressed',String(button===b)))
+ document.querySelector<HTMLElement>('.outfit')!.dataset.cue=button.innerText.toLowerCase()
+})
+</script>

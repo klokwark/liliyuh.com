@@ -1,0 +1,17 @@
+<header><div class="wrap bar">
+<a class="logo" href="#me" aria-label="Liliyuh home">✦ LILIYUH</a>
+<nav aria-label="Explore">{['Me','Projects','Content','Music'].map(label=><a href={'#'+label.toLowerCase()}>{label}</a>)}</nav>
+<button id="motion" aria-pressed="false" aria-label="Pause motion" title="Pause motion">Ⅱ</button>
+</div></header>
+<script>
+const motion=document.querySelector<HTMLButtonElement>('#motion')!
+function pause(value:boolean){
+ document.documentElement.classList.toggle('still',value)
+ motion.textContent=value?'▶︎':'Ⅱ'
+ motion.setAttribute('aria-pressed',String(value))
+ motion.title=value?'Resume motion':'Pause motion'
+ motion.setAttribute('aria-label',motion.title)
+}
+pause(matchMedia('(prefers-reduced-motion: reduce)').matches)
+motion.onclick=()=>pause(!document.documentElement.classList.contains('still'))
+</script>
