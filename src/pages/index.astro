@@ -1,0 +1,106 @@
+---
+import '@fontsource-variable/outfit/index.css'
+import '../styles/persona.css'
+import Navigation from '../components/Navigation.astro'
+import Signoff from '../components/Signoff.astro'
+import Collection from '../components/Collection.astro'
+---
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Liliyuh</title>
+    <meta name="description" content="I’m Liliya, also known as LILIYUH. A perfectly normal girl with fox ears and a concerning amount of free will." />
+    <meta name="theme-color" content="#0b0610" />
+    <link rel="icon" href="/persona/charm.webp" />
+    <link rel="preload" href="/persona/liliyuh.svg" as="image" />
+    <link rel="preload" href="/persona/chrome.webp" as="image" />
+  </head>
+  <body>
+    <a class="skip" href="#me">Skip to about me</a>
+    <Navigation />
+    <main>
+      <div class="hero">
+        <div class="stage">
+          <h1>
+            <span class="sr-only">Liliyuh</span>
+            <img src="/persona/liliyuh.svg" width="4830" height="1350" alt="" fetchpriority="high" />
+          </h1>
+        </div>
+        <a class="pill" href="#me">who the hell are you?
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-8-8 8 8 8-8"/></svg>
+        </a>
+      </div>
+
+      <section id="me">
+        <div class="wrap intro">
+          <div class="photo">
+            <img src="/persona/liliya.webp" width="1160" height="1160" alt="Liliya winks over a pink camera, with purple fox ears, a silver crescent clip and a racing jacket" />
+          </div>
+          <div class="story">
+            <h2>hiii, i’m <span>liliya.</span></h2>
+            <p>You can stay. I’ve decided I like you. <em>For now.</em></p>
+            <p>Oh, right. Introductions.</p>
+            <p>I’m Liliya, also known as <strong>LILIYUH.</strong> A perfectly normal girl with fox ears and a concerning amount of free will.</p>
+            <p>I write code, take photos and occasionally pick up a financially devastating hobby.</p>
+            <p>Yes, the little box of pretty screws counts as a collection. Put it back.</p>
+            <p>Anyway, enough about you.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap workshop">
+          <div class="story">
+            <h2>wouldn’t it be <span>funny if...</span></h2>
+            <p>That sentence has cost me a considerable amount of money.</p>
+            <p>I collect noises. Your microwave sounds particularly interesting.</p>
+            <p>Open that drawer again, would you? <em>Exactly like that.</em></p>
+          </div>
+          <Collection />
+        </div>
+      </section>
+
+      <section id="content">
+        <div class="wrap">
+          <h2>i’m allowed on the <span>internet.</span></h2>
+          <p>Apparently.</p>
+        </div>
+        <div class="film">
+          <div class="frames">
+            {['lily', 'games', 'keys', 'audio'].map((pic, i) => (
+              <div class="frame" data-frame={`0${i + 1}`}>
+                <img src={'/art/' + pic + '.webp'} width="762" height="506" alt="" loading="lazy" />
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="wrap captions">
+          <p>I’ll play just about any game you put in front of me. Sometimes I even remember to hit record.</p>
+          <p>I shoot people, too. <em>With a camera, darling.</em> I’ve also taken 40 photos of the same puddle. The light kept getting better.</p>
+        </div>
+      </section>
+
+      <section id="music">
+        <div class="wrap music">
+          <div class="story">
+            <h2>turn it up, <span>darling.</span></h2>
+            <p>I love the idea that I can sit in my room, put a few sounds together and make somebody I’ll never meet feel something.</p>
+            <p>There’s something really beautiful about that.</p>
+            <p>Anyway, this one’s called <strong>YUH</strong>.</p>
+            <p>It’s fucking dubstep.</p>
+          </div>
+          <div class="disc" aria-hidden="true">
+            <span>YUH</span>
+            <small>Liliyuh</small>
+          </div>
+        </div>
+      </section>
+    </main>
+    <Signoff />
+    <script>
+      import '../scripts/persona'
+    </script>
+  </body>
+</html>

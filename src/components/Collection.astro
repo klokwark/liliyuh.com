@@ -1,0 +1,21 @@
+<div class="collection enhanced" role="group" aria-label="Play a sound from the collection">
+  <div class="grille" aria-hidden="true">Liliyuh</div>
+  <p class="reaction" aria-live="polite">go on. press one.</p>
+  <div class="sampler">
+    {['microwave', 'drawer', 'kettle'].map((name) => (
+      <button type="button" class="key" data-sound={name}>
+        <svg viewBox="0 0 42 21" aria-hidden="true">
+          {Array.from({ length: 14 }, (_, index) => {
+            const amplitude = Math.abs(Math.sin(index * name.length) * Math.sin(index / 4)) * 8 + 1
+            return <path stroke="currentColor" stroke-width="1.8" d={`M${index * 3 + 1} ${10 - amplitude}v${2 * amplitude}`} />
+          })}
+        </svg>
+        {name}
+      </button>
+    ))}
+  </div>
+  <label class="volume">Volume <input type="range" min="0" max="100" value="65" /></label>
+</div>
+<script>
+  import '../scripts/collection'
+</script>

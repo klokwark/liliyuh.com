@@ -1,0 +1,23 @@
+{
+  "name": "liliyuh",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "cf deploy ./dist",
+    "check:deploy": "cf deploy ./dist --dry-run"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.1",
+    "astro": "^5.18.2"
+  },
+  "private": true,
+  "devDependencies": {
+    "cf": "1.2.0"
+  }
+}

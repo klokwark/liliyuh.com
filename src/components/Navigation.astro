@@ -1,0 +1,24 @@
+---
+import FoxLogo from './FoxLogo.astro'
+import { sections } from '../sections'
+---
+<header class="masthead">
+  <div class="masthead-inner">
+    <FoxLogo />
+    <div class="toggles">
+      <button class="motion enhanced" type="button" aria-label="Pause motion">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path class="pause" d="M3 2h3v12H3zm7 0h3v12h-3z" />
+          <path class="play" d="M4 1l10 7-10 7z" />
+        </svg>
+        <span>Motion on</span>
+      </button>
+      <button type="button" class="menu enhanced" aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav id="navigation" aria-label="Main">
+      {sections.map(({id, name}) => <a href={'#' + id}>{name}</a>)}
+    </nav>
+  </div>
+</header>

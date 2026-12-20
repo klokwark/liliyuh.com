@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -342 4830 1350" fill-rule="evenodd">
+  <title>Liliyuh</title>
+  <defs>
+    <!-- Outlines from Excelorate. Keep the two dots and the y descender clear of the rim. -->
+      <path id="letter-L" d="M642 460H562C542 460 524 473 518 492L512 510C507 526 519 543 536 543C546 543 556 550 557 560C558 572 549 582 537 582H308C278 582 256 555 261 526L415 61C425 31 402 0 370 0H219C182 0 150 21 134 53C133 57 131 60 130 64L-59 639C-64 652 -62 665 -56 676C-48 690 -33 700 -15 700H560C600 700 636 674 649 636L686 521C696 491 674 460 642 460Z" />
+      <path id="letter-i" d="M123 303H258C278 303 296 290 302 271L332 181C342 151 320 120 288 120H187C146 120 110 146 98 184L79 241C69 272 91 303 123 303ZM334 528H220L230 498C240 467 217 436 185 436H85C45 436 9 462 -3 501L-49 639C-59 669 -36 700 -4 700H308C328 700 346 687 353 668L378 589C388 559 366 528 334 528Z" />
+      <path id="letter-l" d="M388 0H236C200 0 167 21 152 53C150 57 148 60 147 64L58 335L-42 639C-52 669 -29 700 2 700H222L222 699H317C337 699 355 686 361 667L387 588C397 558 375 526 343 526H279L432 61C442 31 419 0 388 0Z" />
+      <path id="letter-y" d="M681 117H529C488 117 453 142 440 181L382 354C372 384 395 416 427 416H519C530 416 539 423 540 433C541 445 532 455 521 455H139C128 455 118 445 120 433C121 423 130 416 140 416H239C280 416 316 390 328 351L386 178C396 148 374 117 342 117H190C150 117 114 142 101 181L12 450C-8 511 37 573 101 573H347L312 673C299 711 264 737 223 737H-82L-89 759C-99 789 -76 820 -45 820H446C467 820 486 813 502 802C502 801 503 800 504 800C505 799 506 798 507 798C517 789 525 779 531 766C533 763 534 759 523 791L713 213C736 148 713 117 681 117Z" />
+      <path id="letter-u" d="M531 183 453 421C453 421 453 421 453 421H169C159 421 150 414 149 403C148 392 157 382 168 382H291C311 382 329 369 335 350L392 180C402 150 380 118 348 118H197C157 118 121 144 108 183L-42 639C-52 669 -29 700 2 700H577C613 700 646 679 661 647C663 643 665 640 666 636L816 180C826 150 804 118 772 118H620C580 118 544 144 531 183Z" />
+      <path id="letter-h" d="M711 303H353L432 61C442 31 419 0 388 0H236C200 0 167 21 152 53C150 57 148 60 147 64L-42 639C-52 669 -29 700 3 700H188C208 700 226 687 232 668L314 421H609C619 421 628 429 629 439C631 450 621 460 610 460H474C454 460 436 473 429 492L381 639C371 669 394 700 426 700H611C631 700 649 687 655 668L755 364C765 334 743 303 711 303Z" />
+    <g id="name">
+      <use href="#letter-L"/>
+      <use href="#letter-i" x="805"/>
+      <use href="#letter-l" x="1275"/>
+      <use href="#letter-i" x="1755"/>
+      <use href="#letter-y" x="2190"/>
+      <use href="#letter-u" x="2950"/>
+      <use href="#letter-h" x="3785"/>
+    </g>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#02beb6"/>
+      <stop offset=".18" stop-color="#31e7dc"/>
+      <stop offset=".4" stop-color="#6df8ee"/>
+      <stop offset=".56" stop-color="#40e7de"/>
+      <stop offset=".81" stop-color="#0ac9c0"/>
+      <stop offset="1" stop-color="#07938e"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".12" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".22" stop-color="#cdf8f6"/>
+      <stop offset=".48" stop-color="#f8ffff"/>
+      <stop offset=".78" stop-color="#daeff3"/>
+      <stop offset="1" stop-color="#faffff"/>
+    </linearGradient>
+    <linearGradient id="depth" x2="0" y2="1">
+      <stop stop-color="#8fbbbe"/>
+      <stop offset=".08" stop-color="#eefcff"/>
+      <stop offset=".19" stop-color="#6cc8c7"/>
+      <stop offset=".42" stop-color="#1b8986"/>
+      <stop offset=".51" stop-color="#e0fffc"/>
+      <stop offset=".58" stop-color="#9ad7d6"/>
+      <stop offset=".67" stop-color="#2abbb5"/>
+      <stop offset=".9" stop-color="#478989"/>
+      <stop offset=".96" stop-color="#80bdbf"/>
+      <stop offset="1" stop-color="#2d666d"/>
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffedfc"/>
+      <stop offset=".35" stop-color="#ff7197"/>
+      <stop offset=".57" stop-color="#ff1949"/>
+      <stop offset=".87" stop-color="#ad0026"/>
+      <stop offset="1" stop-color="#610224"/>
+    </linearGradient>
+    <filter id="inset" x="-10%" y="-25%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="19" dy="30" result="shift"/>
+      <feGaussianBlur in="shift" stdDeviation="26" result="blur"/>
+      <feComposite in="SourceAlpha" in2="blur" operator="out" result="shade"/>
+      <feFlood flood-color="#002936" flood-opacity=".77"/>
+      <feComposite in2="shade" operator="in" result="wall"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="wall"/></feMerge>
+    </filter>
+    <filter id="pin" x="-50%" y="-50%" width="200%" height="240%">
+      <feDropShadow dx="3" dy="27" stdDeviation="16" flood-color="#161326" flood-opacity=".65"/>
+    </filter>
+    <clipPath id="reflection"><use href="#name"/></clipPath>
+    <g id="horn" filter="url(#pin)" stroke-linejoin="round">
+      <path d="M115 58Q100-138 365-255Q293-107 423 82Q298 43 115 58Z" fill="url(#ruby)" stroke="#fff4fc" stroke-width="16"/>
+      <path d="M151-4Q164-124 313-203Q184-108 151-4" fill="white" opacity=".77"/>
+    </g>
+    <path id="glint" fill="white" d="M0-110C7-10 7-10 89 0C7 8 7 8 0 110C-6 10-6 9-89 0C-7-8-7-8 0-110Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-width="112">
+    <g fill="url(#depth)" stroke="url(#depth)">
+      <use href="#name" transform="translate(101 117) scale(.955 .94)"/>
+      <use href="#name" transform="translate(88 102) scale(.961 .948)"/>
+      <use href="#name" transform="translate(75 88) scale(.967 .955)"/>
+      <use href="#name" transform="translate(63 73) scale(.972 .963)"/>
+      <use href="#name" transform="translate(50 58) scale(.978 .97)"/>
+      <use href="#name" transform="translate(38 44) scale(.983 .978)"/>
+      <use href="#name" transform="translate(25 29) scale(.989 .985)"/>
+      <use href="#name" transform="translate(13 15) scale(.994 .993)"/>
+    </g>
+    <use href="#name" stroke="#96c6cb" fill="#96c6cb" transform="translate(0 11)"/>
+    <use href="#name" stroke="url(#edge)" fill="url(#edge)"/>
+  </g>
+  <use href="#name" fill="url(#glass)" filter="url(#inset)"/>
+  <g clip-path="url(#reflection)">
+    <path d="M-120 220Q2120 480 4620 210V307Q2100 400-120 315Z" fill="#deffff" opacity=".18"/>
+    <path d="M-120 651Q2340 560 4610 664V700Q2490 595-120 679Z" fill="#fff" opacity=".13"/>
+    <use href="#name" fill="none" stroke="#115b5d" stroke-width="14" opacity=".56"/>
+  </g>
+  <use href="#horn"/>
+  <use href="#horn" transform="translate(4370 0) scale(-1 1)"/>
+  <use href="#glint" transform="translate(739 516) scale(.9)"/>
+  <use href="#glint" transform="translate(1570 -26) scale(.68)"/>
+  <use href="#glint" transform="translate(2916 142) scale(.84)"/>
+  <use href="#glint" transform="translate(3874 666) scale(.6)"/>
+</svg>

@@ -1,0 +1,23 @@
+---
+import FoxLogo from './FoxLogo.astro'
+import { sections } from '../sections'
+---
+<footer>
+  <div class="wrap">
+    <div class="farewell">
+      <div>
+        <h2>oh. you’re leaving already?</h2>
+        <p>that’s okay. i had fun. come back sometime, yeah?</p>
+        <p><em>or don’t. see if i care.</em> <small>(i care.)</small></p>
+      </div>
+      <nav aria-label="Footer">
+        {sections.map(({id,name}) => <a href={'#' + id}>{name}</a>)}
+      </nav>
+    </div>
+    <div class="colophon">
+      <FoxLogo />
+      <small>© {new Date().getFullYear()} Liliyuh</small>
+      <a href="#top" class="to-top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+  </div>
+</footer>
